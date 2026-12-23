@@ -53,9 +53,8 @@ Result :: enum {
 }
 
 @(link_prefix = "ghostty_")
-
 foreign lib {
-	free :: proc(allocator: ^Allocator, ptr: ^u8, len: c.size_t) ---
+	free :: proc(allocator: ^Allocator, ptr: [^]u8, len: c.size_t) ---
 }
 
 // ############
